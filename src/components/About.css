@@ -1,0 +1,23 @@
+.about {
+  max-width: 800px;
+  margin: 10px auto;
+  text-align: center;
+  line-height: 1.6;
+  background: linear-gradient( rgba(0, 0, 0, 0.5)), rgba(49, 41, 106, 0.5), url('../assets/home-bg.jpg');
+  padding: 50px 200px ;
+  font-family: "Poppins", sans-serif;
+}
+
+.about h2 {
+  margin-bottom: 15px;
+  font-size: 2rem;
+}
+
+.about ul {
+  list-style: none;
+  margin-top: 15px;
+}
+
+.about li {
+  margin: 8px 0;
+}

@@ -1,0 +1,81 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+  
+}
+
+main {
+  padding: 40px 20px;
+ 
+}
+
+section {
+  margin-bottom: 60px;
+}
+
+h2 {
+  color: white;
+  margin-bottom: 10px;
+  text-align: center;
+}
+/* Light Mode */
+.light-mode {
+  --bg-color: #ffffff;
+  --text-color: #000000;
+  --primary-color: #2563eb;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+/* Dark Mode */
+.dark-mode {
+  --bg-color: #121212;
+  --text-color: #ffffff;
+  --primary-color: #38bdf8;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+/* Floating Hire Me Button */
+
+/* Services Section Styling */
+.services-section {
+  padding: 80px 20px;
+  text-align: center;
+  background: #f9fafb;
+}
+
+.services-section h2 {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 40px;
+  color: #111;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.service-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  color: #000000;
+  font-size: 18px;
+  font-weight: 500;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
